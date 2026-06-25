@@ -1,0 +1,28 @@
+.category-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.category-tabs__tab {
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--text-muted);
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s, border-color 0.15s;
+}
+
+.category-tabs__tab:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+.category-tabs__tab--active {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #fff;
+}
